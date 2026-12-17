@@ -85,7 +85,7 @@ INSTALLED_APPS = [
     "ckeditor_uploader",
     "drf_spectacular",
     "constance",
-    # "global_permissions",
+    "global_permissions",
     "formtools",
     "qr_code",
     "django_object_actions",
